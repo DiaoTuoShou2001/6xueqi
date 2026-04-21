@@ -1,0 +1,222 @@
+[
+  {
+    "function": "Функция 1 (Квадратичная)",
+    "initial_point": [
+      0.0,
+      0.0
+    ],
+    "optimal_point": [
+      49.904669,
+      50.095331
+    ],
+    "optimal_value": -5031.6712062257,
+    "experiments": [
+      {
+        "tolerance": 0.01,
+        "method": "Hooke-Jeeves",
+        "iterations": 43,
+        "function_evaluations": 119,
+        "optimal_value": -1008.3297421787194,
+        "optimal_point": [
+          5.0195970273835,
+          5.285128161033922
+        ],
+        "error_from_optimal": 4023.341464046981
+      },
+      {
+        "tolerance": 0.01,
+        "method": "Nelder-Mead",
+        "iterations": 57,
+        "function_evaluations": 114,
+        "optimal_value": -5031.671197200764,
+        "optimal_point": [
+          49.90462474702305,
+          50.09502212894496
+        ],
+        "error_from_optimal": 9.024935934576206e-06
+      },
+      {
+        "tolerance": 0.001,
+        "method": "Hooke-Jeeves",
+        "iterations": 57,
+        "function_evaluations": 147,
+        "optimal_value": -1018.22344288127,
+        "optimal_point": [
+          5.074782719408838,
+          5.34031385305926
+        ],
+        "error_from_optimal": 4013.4477633444303
+      },
+      {
+        "tolerance": 0.001,
+        "method": "Nelder-Mead",
+        "iterations": 63,
+        "function_evaluations": 126,
+        "optimal_value": -5031.671206139261,
+        "optimal_point": [
+          49.90469598087954,
+          50.09533157417144
+        ],
+        "error_from_optimal": 8.643928595120087e-08
+      },
+      {
+        "tolerance": 0.0001,
+        "method": "Hooke-Jeeves",
+        "iterations": 71,
+        "function_evaluations": 175,
+        "optimal_value": -1019.2395249410458,
+        "optimal_point": [
+          5.080454134741116,
+          5.345985268391537
+        ],
+        "error_from_optimal": 4012.4316812846546
+      },
+      {
+        "tolerance": 0.0001,
+        "method": "Nelder-Mead",
+        "iterations": 68,
+        "function_evaluations": 136,
+        "optimal_value": -5031.671206215341,
+        "optimal_point": [
+          49.90462775991934,
+          50.09529690460289
+        ],
+        "error_from_optimal": 1.0359144653193653e-08
+      },
+      {
+        "tolerance": 1e-05,
+        "method": "Hooke-Jeeves",
+        "iterations": 86,
+        "function_evaluations": 205,
+        "optimal_value": -1019.3457340282171,
+        "optimal_point": [
+          5.081046998245917,
+          5.346578131896338
+        ],
+        "error_from_optimal": 4012.325472197483
+      },
+      {
+        "tolerance": 1e-05,
+        "method": "Nelder-Mead",
+        "iterations": 75,
+        "function_evaluations": 150,
+        "optimal_value": -5031.671206225596,
+        "optimal_point": [
+          49.904672776177435,
+          50.095333750671244
+        ],
+        "error_from_optimal": 1.0459189070388675e-10
+      }
+    ]
+  },
+  {
+    "function": "Функция 2 (Розенброк)",
+    "initial_point": [
+      -1.0,
+      1.0
+    ],
+    "optimal_point": [
+      1.0,
+      1.0
+    ],
+    "optimal_value": 0.0,
+    "experiments": [
+      {
+        "tolerance": 0.01,
+        "method": "Hooke-Jeeves",
+        "iterations": 43,
+        "function_evaluations": 168,
+        "optimal_value": 0.003060121380050767,
+        "optimal_point": [
+          0.968744043407226,
+          0.9339008277787831
+        ],
+        "error_from_optimal": 0.003060121380050767
+      },
+      {
+        "tolerance": 0.01,
+        "method": "Nelder-Mead",
+        "iterations": 62,
+        "function_evaluations": 119,
+        "optimal_value": 3.8599949704620895e-05,
+        "optimal_point": [
+          1.0045582432976192,
+          1.0095594296393617
+        ],
+        "error_from_optimal": 3.8599949704620895e-05
+      },
+      {
+        "tolerance": 0.001,
+        "method": "Hooke-Jeeves",
+        "iterations": 57,
+        "function_evaluations": 220,
+        "optimal_value": 0.0009982967087897698,
+        "optimal_point": [
+          0.968744043407226,
+          0.9380028324304825
+        ],
+        "error_from_optimal": 0.0009982967087897698
+      },
+      {
+        "tolerance": 0.001,
+        "method": "Nelder-Mead",
+        "iterations": 73,
+        "function_evaluations": 140,
+        "optimal_value": 1.3213450013510916e-07,
+        "optimal_point": [
+          0.999930766842723,
+          0.9998972233872605
+        ],
+        "error_from_optimal": 1.3213450013510916e-07
+      },
+      {
+        "tolerance": 0.0001,
+        "method": "Hooke-Jeeves",
+        "iterations": 71,
+        "function_evaluations": 265,
+        "optimal_value": 0.0009413595819244119,
+        "optimal_point": [
+          0.9693213038950368,
+          0.9395416965719895
+        ],
+        "error_from_optimal": 0.0009413595819244119
+      },
+      {
+        "tolerance": 0.0001,
+        "method": "Nelder-Mead",
+        "iterations": 81,
+        "function_evaluations": 156,
+        "optimal_value": 7.075960361081978e-10,
+        "optimal_point": [
+          1.0000139762218856,
+          1.000025689320176
+        ],
+        "error_from_optimal": 7.075960361081978e-10
+      },
+      {
+        "tolerance": 1e-05,
+        "method": "Hooke-Jeeves",
+        "iterations": 86,
+        "function_evaluations": 301,
+        "optimal_value": 0.000921396936230794,
+        "optimal_point": [
+          0.9696801117009972,
+          0.9401345600767932
+        ],
+        "error_from_optimal": 0.000921396936230794
+      },
+      {
+        "tolerance": 1e-05,
+        "method": "Nelder-Mead",
+        "iterations": 90,
+        "function_evaluations": 172,
+        "optimal_value": 5.9967584236138746e-12,
+        "optimal_point": [
+          0.9999982231856258,
+          0.9999966148881797
+        ],
+        "error_from_optimal": 5.9967584236138746e-12
+      }
+    ]
+  }
+]
